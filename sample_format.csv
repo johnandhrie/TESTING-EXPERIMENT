@@ -1,0 +1,5 @@
+url,label
+https://www.example.com,0
+https://www.wikipedia.org,0
+http://suspicious-example.test/login,1
+http://account-verification.test,1

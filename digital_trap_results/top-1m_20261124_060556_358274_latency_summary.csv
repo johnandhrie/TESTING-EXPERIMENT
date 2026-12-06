@@ -1,0 +1,4 @@
+dataset,model,runs,latency_mean_ms_per_url,latency_sample_sd_ms_per_url
+top-1m.csv,Rule-based,1,0.0002326080007478595,0.0
+top-1m.csv,XGBoost,1,0.0015634903002064676,0.0
+top-1m.csv,LightGBM,1,0.001937975699780509,0.0

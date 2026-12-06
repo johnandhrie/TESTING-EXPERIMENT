@@ -1,0 +1,4 @@
+dataset,model,runs,latency_mean_ms_per_url,latency_sample_sd_ms_per_url
+tranco_64X5X.csv,Rule-based,1,0.0002480053995968774,0.0
+tranco_64X5X.csv,XGBoost,1,0.0016209042993141339,0.0
+tranco_64X5X.csv,LightGBM,1,0.0014377010967582464,0.0

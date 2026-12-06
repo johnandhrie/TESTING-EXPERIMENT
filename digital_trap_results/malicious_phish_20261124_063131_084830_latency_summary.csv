@@ -1,0 +1,4 @@
+dataset,model,runs,latency_mean_ms_per_url,latency_sample_sd_ms_per_url
+malicious_phish.csv,Rule-based,1,0.00040230143787444675,0.0
+malicious_phish.csv,XGBoost,1,0.0017929110047453882,0.0
+malicious_phish.csv,LightGBM,1,0.002291309111237986,0.0

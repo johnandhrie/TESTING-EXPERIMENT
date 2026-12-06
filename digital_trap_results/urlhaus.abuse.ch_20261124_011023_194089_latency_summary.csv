@@ -1,0 +1,4 @@
+dataset,model,runs,latency_mean_ms_per_url,latency_sample_sd_ms_per_url
+urlhaus.abuse.ch.csv,Rule-based,3,0.00026364244323291507,1.2019834523747416e-05
+urlhaus.abuse.ch.csv,XGBoost,3,0.0018565071073419058,0.00011064811768775264
+urlhaus.abuse.ch.csv,LightGBM,3,0.001594110848566135,8.116532753087929e-05

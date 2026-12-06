@@ -1,0 +1,4 @@
+dataset,model,runs,latency_mean_ms_per_url,latency_sample_sd_ms_per_url
+urlhaus_url_label.csv,Rule-based,3,0.0002590996672493458,1.5331600171316534e-05
+urlhaus_url_label.csv,XGBoost,3,0.0018198797493869047,0.0001352889562635132
+urlhaus_url_label.csv,LightGBM,3,0.001564580284569422,0.00017279235188936447
